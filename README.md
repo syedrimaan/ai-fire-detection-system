@@ -113,7 +113,7 @@ npm run dev
 **Syed Rimaan A** — B.E. Computer Science & Design Engineering, Rajalakshmi Engineering College (2027)
 
 - GitHub: [@syedrimaan](https://github.com/syedrimaan)
-- Portfolio: [syedrimaan.github.io](https://syedrimaan.github.io)
+- Portfolio: [syedrimaan.github.io/my-portfolio](https://syedrimaan.github.io/my-portfolio/)
 - Email: syedrimaan@gmail.com
 
 ---
